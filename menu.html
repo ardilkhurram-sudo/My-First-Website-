@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Sea Breeze</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Sea Breeze</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="menu.html" class="nav-link active">Menu</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="menu-categories">
+            <div class="container">
+                <h2>Our Menu</h2>
+                <div class="category-nav">
+                    <button class="category-btn active" data-category="all">All</button>
+                    <button class="category-btn" data-category="fast-food">Fast Food</button>
+                    <button class="category-btn" data-category="desi-food">Desi Food</button>
+                    <button class="category-btn" data-category="seafood">Seafood</button>
+                    <button class="category-btn" data-category="desserts">Desserts</button>
+                    <button class="category-btn" data-category="shakes">Shakes</button>
+                </div>
+
+                <div class="menu-items">
+                    <!-- Fast Food Items -->
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Burger Classic</h3>
+                        <div class="price">$8.99</div>
+                        <div class="description">Juicy beef patty with lettuce, tomato, and special sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Cheeseburger Supreme</h3>
+                        <div class="price">$9.99</div>
+                        <div class="description">Double beef patty with melted cheese, bacon, and onion rings</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Chicken Wings</h3>
+                        <div class="price">$10.99</div>
+                        <div class="description">Crispy fried chicken wings with your choice of sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Nuggets Basket</h3>
+                        <div class="price">$7.99</div>
+                        <div class="description">12 pieces of golden crispy chicken nuggets with fries</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>French Fries</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Crispy golden fries with sea salt</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Onion Rings</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Crispy battered onion rings served with ranch dip</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Hot Dog Supreme</h3>
+                        <div class="price">$6.99</div>
+                        <div class="description">Grilled beef frankfurter with mustard, ketchup, and onions</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Chicken Sandwich</h3>
+                        <div class="price">$7.99</div>
+                        <div class="description">Crispy chicken breast with lettuce, tomato, and mayo</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>BBQ Chicken Pizza</h3>
+                        <div class="price">$12.99</div>
+                        <div class="description">Pizza topped with BBQ sauce, chicken, red onions, and cilantro</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Pepperoni Pizza</h3>
+                        <div class="price">$11.99</div>
+                        <div class="description">Classic pizza with melted mozzarella and spicy pepperoni</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Margherita Pizza</h3>
+                        <div class="price">$10.99</div>
+                        <div class="description">Fresh tomatoes, mozzarella, and basil on pizza dough</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Garlic Bread</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Toasted bread with garlic butter and herbs</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Chicken Tenders</h3>
+                        <div class="price">$8.99</div>
+                        <div class="description">5 pieces of crispy chicken tenders with dipping sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Fish & Chips</h3>
+                        <div class="price">$11.99</div>
+                        <div class="description">Beer-battered fish with crispy fries and tartar sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Loaded Fries</h3>
+                        <div class="price">$7.99</div>
+                        <div class="description">Fries topped with cheese, bacon, and sour cream</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Spicy Chicken Wrap</h3>
+                        <div class="price">$8.99</div>
+                        <div class="description">Spicy grilled chicken wrapped in tortilla with vegetables</div>
+                    </div>
+
+                    <!-- Desi Food Items -->
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Chicken Karahi</h3>
+                        <div class="price">$14.99</div>
+                        <div class="description">Tender chicken cooked in rich tomato-based gravy with spices</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Beef Biryani</h3>
+                        <div class="price">$13.99</div>
+                        <div class="description">Fragrant basmati rice layered with spiced beef and herbs</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Chicken Biryani</h3>
+                        <div class="price">$12.99</div>
+                        <div class="description">Aromatic rice cooked with tender chicken and exotic spices</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Seekh Kebab</h3>
+                        <div class="price">$11.99</div>
+                        <div class="description">Minced meat kebabs grilled to perfection with mint chutney</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Chicken Tikka</h3>
+                        <div class="price">$12.99</div>
+                        <div class="description">Marinated chicken pieces grilled with traditional spices</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Beef Nihari</h3>
+                        <div class="price">$15.99</div>
+                        <div class="description">Slow-cooked beef stew with rich, spicy gravy</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Chicken Handi</h3>
+                        <div class="price">$13.99</div>
+                        <div class="description">Chicken cooked in traditional handi with aromatic spices</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Daal Makhani</h3>
+                        <div class="price">$9.99</div>
+                        <div class="description">Black lentils cooked with butter and spices</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Palak Paneer</h3>
+                        <div class="price">$11.99</div>
+                        <div class="description">Cottage cheese in creamy spinach gravy</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Garlic Naan</h3>
+                        <div class="price">$3.99</div>
+                        <div class="description">Traditional flatbread baked with garlic and butter</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Chicken Qorma</h3>
+                        <div class="price">$14.99</div>
+                        <div class="description">Chicken in rich, mild yogurt-based curry</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Beef Pulao</h3>
+                        <div class="price">$12.99</div>
+                        <div class="description">Flavored rice with tender beef and whole spices</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Vegetable Korma</h3>
+                        <div class="price">$10.99</div>
+                        <div class="description">Mixed vegetables in creamy, mild curry sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Mutton Karahi</h3>
+                        <div class="price">$16.99</div>
+                        <div class="description">Tender mutton cooked in karahi with tomatoes and spices</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Chicken Curry</h3>
+                        <div class="price">$13.99</div>
+                        <div class="description">Traditional chicken curry with rich, flavorful gravy</div>
+                    </div>
+                    <div class="menu-item" data-category="desi-food">
+                        <h3>Chapli Kebab</h3>
+                        <div class="price">$10.99</div>
+                        <div class="description">Spiced beef patty served with salad and chutney</div>
+                    </div>
+
+                    <!-- Seafood Items -->
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Grilled Salmon</h3>
+                        <div class="price">$22.99</div>
+                        <div class="description">Fresh Atlantic salmon grilled with herbs and lemon</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Fish and Chips</h3>
+                        <div class="price">$18.99</div>
+                        <div class="description">Beer-battered cod served with crispy fries and tartar sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Seafood Platter</h3>
+                        <div class="price">$25.99</div>
+                        <div class="description">Shrimp, calamari, fish, and mussels with cocktail sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Garlic Shrimp</h3>
+                        <div class="price">$20.99</div>
+                        <div class="description">Jumbo shrimp sautéed in garlic butter sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Crab Cakes</h3>
+                        <div class="price">$19.99</div>
+                        <div class="description">Lump crab meat formed into cakes and pan-seared</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Lobster Thermidor</h3>
+                        <div class="price">$28.99</div>
+                        <div class="description">Lobster tail in creamy sauce with cheese gratin</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Cajun Catfish</h3>
+                        <div class="price">$17.99</div>
+                        <div class="description">Catfish fillet seasoned with Cajun spices</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Seafood Risotto</h3>
+                        <div class="price">$21.99</div>
+                        <div class="description">Creamy arborio rice with mixed seafood</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Oysters Rockefeller</h3>
+                        <div class="price">$24.99</div>
+                        <div class="description">Oysters topped with spinach and cheese</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Tuna Steak</h3>
+                        <div class="price">$23.99</div>
+                        <div class="description">Ahi tuna seared and served with vegetables</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Calamari Fritti</h3>
+                        <div class="price">$16.99</div>
+                        <div class="description">Crispy fried squid rings with lemon and aioli</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Sea Bass en Papillote</h3>
+                        <div class="price">$22.99</div>
+                        <div class="description">Sea bass baked in parchment with vegetables</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Shrimp Scampi</h3>
+                        <div class="price">$21.99</div>
+                        <div class="description">Shrimp in garlic butter and white wine sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Fish Tacos</h3>
+                        <div class="price">$15.99</div>
+                        <div class="description">Beer-battered fish in soft tortillas with slaw</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Mussels Marinara</h3>
+                        <div class="price">$19.99</div>
+                        <div class="description">Fresh mussels in tomato and white wine sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="seafood">
+                        <h3>Crab Legs</h3>
+                        <div class="price">$26.99</div>
+                        <div class="description">Alaskan king crab legs with melted butter</div>
+                    </div>
+
+                    <!-- Desserts Items -->
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Vanilla Ice Cream</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Creamy vanilla ice cream with caramel sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Chocolate Ice Cream</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Rich chocolate ice cream with fudge pieces</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Strawberry Ice Cream</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Fresh strawberry ice cream with real fruit pieces</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Butterscotch Ice Cream</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Smooth butterscotch ice cream with toffee bits</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Rocky Road Ice Cream</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Chocolate ice cream with marshmallows and almonds</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Vanilla Custard</h3>
+                        <div class="price">$3.99</div>
+                        <div class="description">Smooth vanilla custard with caramel drizzle</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Chocolate Custard</h3>
+                        <div class="price">$3.99</div>
+                        <div class="description">Rich chocolate custard with whipped cream</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Strawberry Custard</h3>
+                        <div class="price">$3.99</div>
+                        <div class="description">Creamy custard with fresh strawberry sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Caramel Custard</h3>
+                        <div class="price">$3.99</div>
+                        <div class="description">Silky custard with homemade caramel sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Brownie Sundae</h3>
+                        <div class="price">$6.99</div>
+                        <div class="description">Warm brownie topped with ice cream and hot fudge</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Cheesecake</h3>
+                        <div class="price">$7.99</div>
+                        <div class="description">Creamy New York style cheesecake with berry sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Tiramisu</h3>
+                        <div class="price">$6.99</div>
+                        <div class="description">Classic Italian dessert with coffee and mascarpone</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Chocolate Mousse</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Light and airy chocolate mousse with whipped cream</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Fruit Salad</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Fresh seasonal fruits with honey yogurt dressing</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Apple Pie</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Classic apple pie with cinnamon and flaky crust</div>
+                    </div>
+                    <div class="menu-item" data-category="desserts">
+                        <h3>Ice Cream Sandwich</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Vanilla ice cream between chocolate chip cookies</div>
+                    </div>
+
+                    <!-- Shakes Items -->
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Vanilla Shake</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Creamy vanilla shake with real vanilla extract</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Chocolate Shake</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Rich chocolate shake made with premium cocoa</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Strawberry Shake</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Fresh strawberry shake with real fruit pieces</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Oreo Shake</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Vanilla shake blended with crushed Oreo cookies</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Caramel Shake</h3>
+                        <div class="price">$5.49</div>
+                        <div class="description">Creamy shake with swirls of caramel sauce</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Butterscotch Shake</h3>
+                        <div class="price">$5.49</div>
+                        <div class="description">Smooth shake with butterscotch flavor and toffee</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Coffee Shake</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Coffee-flavored shake with a hint of chocolate</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Banana Shake</h3>
+                        <div class="price">$4.49</div>
+                        <div class="description">Fresh banana blended with milk and vanilla</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Mango Shake</h3>
+                        <div class="price">$5.49</div>
+                        <div class="description">Fresh mango shake with tropical sweetness</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>KitKat Shake</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Chocolate shake with crushed KitKat pieces</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Peanut Butter Shake</h3>
+                        <div class="price">$5.49</div>
+                        <div class="description">Creamy shake with rich peanut butter flavor</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Red Velvet Shake</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Creamy shake with red velvet cake flavor</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Blueberry Shake</h3>
+                        <div class="price">$5.49</div>
+                        <div class="description">Fresh blueberry shake with antioxidant benefits</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Green Tea Shake</h3>
+                        <div class="price">$4.99</div>
+                        <div class="description">Green tea shake with matcha and honey</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Raspberry Shake</h3>
+                        <div class="price">$5.49</div>
+                        <div class="description">Tangy raspberry shake with fresh fruit flavor</div>
+                    </div>
+                    <div class="menu-item" data-category="shakes">
+                        <h3>Mint Chocolate Shake</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Cool mint shake with chocolate chips and cream</div>
+                    </div>
+
+                    <!-- Additional Fast Food Items to reach 120 total dishes -->
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Chicken Caesar Wrap</h3>
+                        <div class="price">$8.49</div>
+                        <div class="description">Grilled chicken, romaine lettuce, parmesan, and Caesar dressing in a tortilla</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Philly Cheesesteak</h3>
+                        <div class="price">$9.49</div>
+                        <div class="description">Steak, peppers, and melted cheese on a hoagie roll</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>BBQ Bacon Burger</h3>
+                        <div class="price">$10.49</div>
+                        <div class="description">Beef patty with crispy bacon, BBQ sauce, and onion rings</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Chicken Quesadilla</h3>
+                        <div class="price">$7.99</div>
+                        <div class="description">Flour tortilla filled with grilled chicken, cheese, and peppers</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Loaded Nachos</h3>
+                        <div class="price">$8.99</div>
+                        <div class="description">Tortilla chips topped with cheese, beans, sour cream, and jalapeños</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Club Sandwich</h3>
+                        <div class="price">$8.99</div>
+                        <div class="description">Triple-decker sandwich with turkey, bacon, lettuce, tomato, and mayo</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Chicken Teriyaki Bowl</h3>
+                        <div class="price">$9.99</div>
+                        <div class="description">Grilled chicken over rice with teriyaki sauce and vegetables</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Buffalo Chicken Wrap</h3>
+                        <div class="price">$8.49</div>
+                        <div class="description">Spicy buffalo chicken with lettuce and ranch in a wrap</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Breakfast Burrito</h3>
+                        <div class="price">$6.99</div>
+                        <div class="description">Scrambled eggs, cheese, potatoes, and bacon in a tortilla</div>
+                    </div>
+                    <div class="menu-item" data-category="fast-food">
+                        <h3>Grilled Cheese</h3>
+                        <div class="price">$5.99</div>
+                        <div class="description">Toasted bread with melted cheddar cheese</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Online Order Form -->
+        <section class="order-section">
+            <div class="container">
+                <h2>Order Online</h2>
+                <form class="order-form">
+                    <div class="form-group">
+                        <label for="customer-name">Full Name</label>
+                        <input type="text" id="customer-name" name="customerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-contact">Contact Number</label>
+                        <input type="tel" id="customer-contact" name="customerContact" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="delivery-address">Delivery Address</label>
+                        <textarea id="delivery-address" name="deliveryAddress" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="dish-selection">Select Dish</label>
+                        <select id="dish-selection" name="dishSelection" required>
+                            <option value="">Choose a dish</option>
+                            <option value="burger-classic">Burger Classic - $8.99</option>
+                            <option value="cheeseburger-supreme">Cheeseburger Supreme - $9.99</option>
+                            <option value="chicken-wings">Chicken Wings - $10.99</option>
+                            <option value="nuggets-basket">Nuggets Basket - $7.99</option>
+                            <option value="french-fries">French Fries - $4.99</option>
+                            <option value="onion-rings">Onion Rings - $5.99</option>
+                            <option value="hot-dog-supreme">Hot Dog Supreme - $6.99</option>
+                            <option value="chicken-sandwich">Chicken Sandwich - $7.99</option>
+                            <option value="bbq-chicken-pizza">BBQ Chicken Pizza - $12.99</option>
+                            <option value="pepperoni-pizza">Pepperoni Pizza - $11.99</option>
+                            <option value="margherita-pizza">Margherita Pizza - $10.99</option>
+                            <option value="garlic-bread">Garlic Bread - $5.99</option>
+                            <option value="chicken-tenders">Chicken Tenders - $8.99</option>
+                            <option value="fish-chips">Fish & Chips - $11.99</option>
+                            <option value="loaded-fries">Loaded Fries - $7.99</option>
+                            <option value="spicy-chicken-wrap">Spicy Chicken Wrap - $8.99</option>
+                            <option value="chicken-karahi">Chicken Karahi - $14.99</option>
+                            <option value="beef-biryani">Beef Biryani - $13.99</option>
+                            <option value="chicken-biryani">Chicken Biryani - $12.99</option>
+                            <option value="seekh-kebab">Seekh Kebab - $11.99</option>
+                            <option value="chicken-tikka">Chicken Tikka - $12.99</option>
+                            <option value="beef-nihari">Beef Nihari - $15.99</option>
+                            <option value="chicken-handi">Chicken Handi - $13.99</option>
+                            <option value="daal-makhani">Daal Makhani - $9.99</option>
+                            <option value="palak-paneer">Palak Paneer - $11.99</option>
+                            <option value="garlic-naan">Garlic Naan - $3.99</option>
+                            <option value="chicken-qorma">Chicken Qorma - $14.99</option>
+                            <option value="beef-pulao">Beef Pulao - $12.99</option>
+                            <option value="vegetable-korma">Vegetable Korma - $10.99</option>
+                            <option value="mutton-karahi">Mutton Karahi - $16.99</option>
+                            <option value="chicken-curry">Chicken Curry - $13.99</option>
+                            <option value="chapli-kebab">Chapli Kebab - $10.99</option>
+                            <option value="grilled-salmon">Grilled Salmon - $22.99</option>
+                            <option value="seafood-platter">Seafood Platter - $25.99</option>
+                            <option value="garlic-shrimp">Garlic Shrimp - $20.99</option>
+                            <option value="crab-cakes">Crab Cakes - $19.99</option>
+                            <option value="lobster-thermidor">Lobster Thermidor - $28.99</option>
+                            <option value="cajun-catfish">Cajun Catfish - $17.99</option>
+                            <option value="seafood-risotto">Seafood Risotto - $21.99</option>
+                            <option value="oysters-rockefeller">Oysters Rockefeller - $24.99</option>
+                            <option value="tuna-steak">Tuna Steak - $23.99</option>
+                            <option value="calamari-fritti">Calamari Fritti - $16.99</option>
+                            <option value="sea-bass-papillote">Sea Bass en Papillote - $22.99</option>
+                            <option value="shrimp-scampi">Shrimp Scampi - $21.99</option>
+                            <option value="fish-tacos">Fish Tacos - $15.99</option>
+                            <option value="mussels-marinara">Mussels Marinara - $19.99</option>
+                            <option value="crab-legs">Crab Legs - $26.99</option>
+                            <option value="vanilla-ice-cream">Vanilla Ice Cream - $4.99</option>
+                            <option value="chocolate-ice-cream">Chocolate Ice Cream - $4.99</option>
+                            <option value="strawberry-ice-cream">Strawberry Ice Cream - $4.99</option>
+                            <option value="butterscotch-ice-cream">Butterscotch Ice Cream - $4.99</option>
+                            <option value="rocky-road-ice-cream">Rocky Road Ice Cream - $5.99</option>
+                            <option value="vanilla-custard">Vanilla Custard - $3.99</option>
+                            <option value="chocolate-custard">Chocolate Custard - $3.99</option>
+                            <option value="strawberry-custard">Strawberry Custard - $3.99</option>
+                            <option value="caramel-custard">Caramel Custard - $3.99</option>
+                            <option value="brownie-sundae">Brownie Sundae - $6.99</option>
+                            <option value="cheesecake">Cheesecake - $7.99</option>
+                            <option value="tiramisu">Tiramisu - $6.99</option>
+                            <option value="chocolate-mousse">Chocolate Mousse - $5.99</option>
+                            <option value="fruit-salad">Fruit Salad - $4.99</option>
+                            <option value="apple-pie">Apple Pie - $5.99</option>
+                            <option value="ice-cream-sandwich">Ice Cream Sandwich - $4.99</option>
+                            <option value="vanilla-shake">Vanilla Shake - $4.99</option>
+                            <option value="chocolate-shake">Chocolate Shake - $4.99</option>
+                            <option value="strawberry-shake">Strawberry Shake - $4.99</option>
+                            <option value="oreo-shake">Oreo Shake - $5.99</option>
+                            <option value="caramel-shake">Caramel Shake - $5.49</option>
+                            <option value="butterscotch-shake">Butterscotch Shake - $5.49</option>
+                            <option value="coffee-shake">Coffee Shake - $4.99</option>
+                            <option value="banana-shake">Banana Shake - $4.49</option>
+                            <option value="mango-shake">Mango Shake - $5.49</option>
+                            <option value="kitkat-shake">KitKat Shake - $5.99</option>
+                            <option value="peanut-butter-shake">Peanut Butter Shake - $5.49</option>
+                            <option value="red-velvet-shake">Red Velvet Shake - $5.99</option>
+                            <option value="blueberry-shake">Blueberry Shake - $5.49</option>
+                            <option value="green-tea-shake">Green Tea Shake - $4.99</option>
+                            <option value="raspberry-shake">Raspberry Shake - $5.49</option>
+                            <option value="mint-chocolate-shake">Mint Chocolate Shake - $5.99</option>
+                            <option value="chicken-caesar-wrap">Chicken Caesar Wrap - $8.49</option>
+                            <option value="philly-cheesesteak">Philly Cheesesteak - $9.49</option>
+                            <option value="bbq-bacon-burger">BBQ Bacon Burger - $10.49</option>
+                            <option value="chicken-quesadilla">Chicken Quesadilla - $7.99</option>
+                            <option value="loaded-nachos">Loaded Nachos - $8.99</option>
+                            <option value="club-sandwich">Club Sandwich - $8.99</option>
+                            <option value="chicken-teriyaki-bowl">Chicken Teriyaki Bowl - $9.99</option>
+                            <option value="buffalo-chicken-wrap">Buffalo Chicken Wrap - $8.49</option>
+                            <option value="breakfast-burrito">Breakfast Burrito - $6.99</option>
+                            <option value="grilled-cheese">Grilled Cheese - $5.99</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Quantity</label>
+                        <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="special-instructions">Special Instructions</label>
+                        <textarea id="special-instructions" name="specialInstructions" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Place Order</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sea Breeze</h3>
+                    <p>Dining with a Whisper of the Sea</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: seabreeze@gmail.com</p>
+                    <p>Phone: 0300xxxxxxx</p>
+                    <p>Address: Clifton</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="about.html">About</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sea Breeze Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

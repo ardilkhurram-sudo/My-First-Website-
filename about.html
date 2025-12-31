@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Sea Breeze</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Sea Breeze</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="about.html" class="nav-link active">About</a>
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <h2>About Sea Breeze</h2>
+                    <p>Located along the pristine coastline of Clifton, Sea Breeze has been serving exceptional dining experiences since 2010. Our restaurant was born from a passion for combining the freshest seafood with traditional Desi flavors, creating a unique culinary experience that celebrates both the ocean's bounty and our rich cultural heritage.</p>
+
+                    <p>Our name "Sea Breeze" captures the essence of our location and philosophy. As the gentle ocean breeze flows through our dining area, our guests enjoy a sensory journey that connects them with the sea while indulging in expertly prepared dishes.</p>
+
+                    <p>At Sea Breeze, we pride ourselves on sourcing the finest ingredients. Our seafood is delivered daily from local fishermen, ensuring the freshest catch for our discerning customers. Our Desi dishes are prepared using traditional recipes passed down through generations, with carefully selected spices and premium ingredients.</p>
+
+                    <p>Whether you're looking for a quick bite of fast food, a hearty Desi meal, fresh seafood, a sweet dessert, or a refreshing shake, Sea Breeze offers an unparalleled dining experience with the soothing sound of waves in the background and panoramic ocean views that create the perfect ambiance for any occasion.</p>
+
+                    <div class="restaurant-image"></div>
+
+                    <p>Our team of expert chefs combines traditional cooking techniques with modern culinary innovations to deliver dishes that are not only delicious but also visually stunning. From our signature seafood platters to our handcrafted shakes, every item on our menu is prepared with passion and attention to detail.</p>
+
+                    <p>Join us at Sea Breeze for an unforgettable dining experience where the whisper of the sea enhances the flavors of our carefully crafted cuisine. We look forward to welcoming you to our coastal sanctuary where great food meets beautiful views.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section id="reservation" class="reservation-section">
+            <div class="container">
+                <h2>Reserve Your Table</h2>
+                <form class="reservation-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact">Contact Number</label>
+                        <input type="tel" id="contact" name="contact" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                            <option value="7">7+ People</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="requests">Special Requests</label>
+                        <textarea id="requests" name="requests" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Reserve Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sea Breeze</h3>
+                    <p>Dining with a Whisper of the Sea</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: seabreeze@gmail.com</p>
+                    <p>Phone: 0300xxxxxxx</p>
+                    <p>Address: Clifton</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="about.html">About</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sea Breeze Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
